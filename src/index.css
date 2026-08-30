@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --jh-navy: #14213d;
+  --jh-navy-light: #1f2f52;
+  --jh-teal: #0f9b8e;
+  --jh-teal-dark: #0b7a70;
+  --jh-amber: #f4a340;
+  --jh-bg: #f5f7fa;
+  --jh-border: #e6e9f0;
+  --jh-text: #1c2333;
+  --jh-muted: #6b7280;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--jh-bg);
+  color: var(--jh-text);
+}
+
+h1, h2, h3, h4, h5, .brand-font {
+  font-family: 'Poppins', 'Inter', sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Brand */
+.jh-brand {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.jh-brand-mark {
+  color: var(--jh-teal);
+}
+
+/* Buttons */
+.btn-jh-primary {
+  background-color: var(--jh-teal);
+  border-color: var(--jh-teal);
+  color: #fff;
+}
+.btn-jh-primary:hover {
+  background-color: var(--jh-teal-dark);
+  border-color: var(--jh-teal-dark);
+  color: #fff;
+}
+.btn-jh-outline {
+  border-color: var(--jh-navy);
+  color: var(--jh-navy);
+  background: transparent;
+}
+.btn-jh-outline:hover {
+  background-color: var(--jh-navy);
+  color: #fff;
+}
+
+/* Cards */
+.card {
+  border: 1px solid var(--jh-border);
+}
+.jh-card {
+  border-radius: 14px;
+  border: 1px solid var(--jh-border);
+  transition: box-shadow 0.2s ease, transform 0.15s ease;
+}
+.jh-card:hover {
+  box-shadow: 0 10px 24px rgba(20, 33, 61, 0.08);
+  transform: translateY(-2px);
+}
+
+/* Sidebar */
+.jh-sidebar {
+  background-color: var(--jh-navy);
+  min-height: 100vh;
+  transition: width 0.2s ease;
+}
+.jh-sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.75);
+  border-radius: 10px;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+.jh-sidebar .nav-link:hover {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+.jh-sidebar .nav-link.active {
+  color: #fff;
+  background-color: var(--jh-teal);
+}
+.jh-sidebar-collapsed {
+  width: 76px !important;
+}
+.jh-sidebar-expanded {
+  width: 250px !important;
+}
+
+/* Landing hero */
+.jh-hero {
+  background: radial-gradient(circle at top right, rgba(15, 155, 142, 0.12), transparent 55%),
+    linear-gradient(180deg, #ffffff 0%, var(--jh-bg) 100%);
+}
+
+.jh-hero-mock {
+  background-color: var(--jh-navy);
+  border-radius: 18px;
+}
+
+.jh-step-number {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--jh-teal);
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jh-cta {
+  background: linear-gradient(135deg, var(--jh-navy) 0%, var(--jh-navy-light) 100%);
+  border-radius: 20px;
+}
+
+.jh-stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.jh-timeline-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 3px solid var(--jh-teal);
+  background: #fff;
+}
+.jh-timeline-line {
+  width: 2px;
+  background-color: var(--jh-border);
+  flex: 1;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.jh-auth-side {
+  background: linear-gradient(160deg, var(--jh-navy) 0%, #0b1830 100%);
+  color: #fff;
+}
+
+.calendar-col {
+  flex: 0 0 14.2857%;
+  max-width: 14.2857%;
+}

@@ -1,0 +1,279 @@
+{
+  "users": [
+    {
+      "id": "user001",
+      "fullName": "Ava Thomas",
+      "email": "ava@example.com",
+      "password": "password123",
+      "phone": "+91 98765 43210",
+      "location": "Bengaluru, India",
+      "skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "SQL"
+      ],
+      "preferredRoles": [
+        "Frontend Developer",
+        "Full Stack Developer"
+      ],
+      "preferredLocations": [
+        "Bengaluru",
+        "Remote"
+      ],
+      "experience": "2 years",
+      "education": "B.Tech in Computer Science"
+    },
+    {
+      "id": "user1787769126308",
+      "fullName": "Sandus Pinto",
+      "email": "sanduspinto18@gmail.com",
+      "password": "Sandus1893",
+      "phone": "",
+      "location": "",
+      "skills": [],
+      "preferredRoles": [],
+      "preferredLocations": [],
+      "experience": "",
+      "education": ""
+    }
+  ],
+  "applications": [
+    {
+      "id": "app001",
+      "userId": "user001",
+      "company": "Google",
+      "jobTitle": "Frontend Developer",
+      "location": "Bangalore",
+      "workMode": "Remote",
+      "jobType": "Full Time",
+      "salary": "8-12 LPA",
+      "status": "Interview",
+      "appliedDate": "2026-08-20",
+      "jobUrl": "https://careers.google.com",
+      "source": "LinkedIn",
+      "recruiter": {
+        "name": "John Mathew",
+        "email": "john@example.com",
+        "phone": ""
+      },
+      "notes": "Prepare React interview questions.",
+      "followUpDate": "2026-08-29",
+      "followUpStatus": "Pending",
+      "createdAt": "2026-08-20",
+      "updatedAt": "2026-08-25"
+    },
+    {
+      "id": "app002",
+      "userId": "user001",
+      "company": "Microsoft",
+      "jobTitle": "Software Engineer",
+      "location": "Hyderabad",
+      "workMode": "Hybrid",
+      "jobType": "Full Time",
+      "salary": "10-15 LPA",
+      "status": "Applied",
+      "appliedDate": "2026-08-18",
+      "jobUrl": "https://careers.microsoft.com",
+      "source": "Company Website",
+      "recruiter": {
+        "name": "",
+        "email": "",
+        "phone": ""
+      },
+      "notes": "",
+      "followUpDate": "2026-08-27",
+      "followUpStatus": "Pending",
+      "createdAt": "2026-08-18",
+      "updatedAt": "2026-08-18"
+    },
+    {
+      "id": "app003",
+      "userId": "user001",
+      "company": "Zomato",
+      "jobTitle": "React Developer",
+      "location": "Gurgaon",
+      "workMode": "On-site",
+      "jobType": "Full Time",
+      "salary": "6-9 LPA",
+      "status": "Screening",
+      "appliedDate": "2026-08-15",
+      "jobUrl": "https://zomato.com/careers",
+      "source": "Referral",
+      "recruiter": {
+        "name": "Priya Singh",
+        "email": "priya@zomato.com",
+        "phone": ""
+      },
+      "notes": "Referred by Rohan.",
+      "followUpDate": "2026-08-28",
+      "followUpStatus": "Pending",
+      "createdAt": "2026-08-15",
+      "updatedAt": "2026-08-22"
+    },
+    {
+      "id": "app004",
+      "userId": "user001",
+      "company": "Freshworks",
+      "jobTitle": "UI Engineer",
+      "location": "Chennai",
+      "workMode": "Remote",
+      "jobType": "Contract",
+      "salary": "7-10 LPA",
+      "status": "Offer",
+      "appliedDate": "2026-07-28",
+      "jobUrl": "https://freshworks.com/careers",
+      "source": "AngelList",
+      "recruiter": {
+        "name": "Karan Mehta",
+        "email": "karan@freshworks.com",
+        "phone": ""
+      },
+      "notes": "Offer received, negotiating salary.",
+      "followUpDate": "2026-08-26",
+      "followUpStatus": "Completed",
+      "createdAt": "2026-07-28",
+      "updatedAt": "2026-08-24"
+    },
+    {
+      "id": "app005",
+      "userId": "user001",
+      "company": "Paytm",
+      "jobTitle": "Frontend Engineer",
+      "location": "Noida",
+      "workMode": "On-site",
+      "jobType": "Full Time",
+      "salary": "9-12 LPA",
+      "status": "Rejected",
+      "appliedDate": "2026-07-10",
+      "jobUrl": "https://paytm.com/careers",
+      "source": "Naukri",
+      "recruiter": {
+        "name": "",
+        "email": "",
+        "phone": ""
+      },
+      "notes": "Rejected after final round.",
+      "followUpDate": "",
+      "followUpStatus": "Completed",
+      "createdAt": "2026-07-10",
+      "updatedAt": "2026-07-30"
+    },
+    {
+      "id": "app006",
+      "userId": "user001",
+      "company": "Swiggy",
+      "jobTitle": "Frontend Developer Intern",
+      "location": "Bangalore",
+      "workMode": "Hybrid",
+      "jobType": "Internship",
+      "salary": "40k/month",
+      "status": "Wishlist",
+      "appliedDate": "",
+      "jobUrl": "https://swiggy.com/careers",
+      "source": "LinkedIn",
+      "recruiter": {
+        "name": "",
+        "email": "",
+        "phone": ""
+      },
+      "notes": "Planning to apply next week.",
+      "followUpDate": "",
+      "followUpStatus": "Pending",
+      "createdAt": "2026-08-24",
+      "updatedAt": "2026-08-24"
+    }
+  ],
+  "jobs": [],
+  "interviews": [
+    {
+      "id": "int001",
+      "userId": "user001",
+      "applicationId": "app001",
+      "company": "Google",
+      "jobTitle": "Frontend Developer",
+      "date": "2026-08-30",
+      "time": "10:30 AM",
+      "type": "Technical Round",
+      "notes": "Focus on React hooks and system design basics."
+    },
+    {
+      "id": "int002",
+      "userId": "user001",
+      "applicationId": "app003",
+      "company": "Zomato",
+      "jobTitle": "React Developer",
+      "date": "2026-09-02",
+      "time": "3:00 PM",
+      "type": "HR Round",
+      "notes": ""
+    }
+  ],
+  "followUps": [
+    {
+      "id": "fu001",
+      "userId": "user001",
+      "applicationId": "app001",
+      "company": "Google",
+      "jobTitle": "Frontend Developer",
+      "followUpDate": "2026-08-29",
+      "type": "Email",
+      "notes": "Ask about next interview round timeline.",
+      "status": "Pending"
+    },
+    {
+      "id": "fu002",
+      "userId": "user001",
+      "applicationId": "app002",
+      "company": "Microsoft",
+      "jobTitle": "Software Engineer",
+      "followUpDate": "2026-08-27",
+      "type": "Call",
+      "notes": "Check application status.",
+      "status": "Pending"
+    },
+    {
+      "id": "fu003",
+      "userId": "user001",
+      "applicationId": "app004",
+      "company": "Freshworks",
+      "jobTitle": "UI Engineer",
+      "followUpDate": "2026-08-26",
+      "type": "Email",
+      "notes": "Respond to offer with counter proposal.",
+      "status": "Completed"
+    },
+    {
+      "id": "fu004",
+      "userId": "user001",
+      "applicationId": "app003",
+      "company": "Zomato",
+      "jobTitle": "React Developer",
+      "followUpDate": "2026-08-18",
+      "type": "Call",
+      "notes": "Missed the recruiter's call.",
+      "status": "Overdue"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note001",
+      "userId": "user001",
+      "title": "Google Interview Prep",
+      "content": "Review React reconciliation, hooks rules, and practice 2 medium LeetCode problems daily.",
+      "relatedApplicationId": "app001",
+      "createdAt": "2026-08-21",
+      "updatedAt": "2026-08-24"
+    },
+    {
+      "id": "note002",
+      "userId": "user001",
+      "title": "Salary Negotiation Notes",
+      "content": "Freshworks offered 8.5 LPA. Target range is 9.5-10.5 LPA based on market research.",
+      "relatedApplicationId": "app004",
+      "createdAt": "2026-08-24",
+      "updatedAt": "2026-08-24"
+    }
+  ],
+  "notifications": []
+}
