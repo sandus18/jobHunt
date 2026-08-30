@@ -1,45 +1,9 @@
-# JobHunt — Job Application Tracker
+💼 JobHunt — Job Application Tracker
 
-A complete job application tracking SaaS dashboard built with React, Vite, Bootstrap 5, and JSON Server.
+A modern and responsive Job Application Tracking Dashboard built with React and Vite. JobHunt helps job seekers organize, monitor, and manage their job applications from a single dashboard.
 
-## Tech Stack
-- React + Vite (JavaScript)
-- React Router DOM
-- Axios
-- JSON Server (mock REST API)
-- Bootstrap 5 + Bootstrap Icons
+Instead of maintaining applications across spreadsheets or notes, users can track application status, company details, follow-ups, notes, and important dates in one place.
 
-## Getting Started
+🚀 Live Demo
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-2. Start the mock backend (Terminal 1):
-   ```bash
-   npm run server
-   ```
-   This runs JSON Server on `http://localhost:5000` using `db.json`.
-
-3. Start the frontend (Terminal 2):
-   ```bash
-   npm run dev
-   ```
-   Open the printed local URL (typically `http://localhost:5173`).
-
-## Demo Account
-A seed user is included in `db.json`:
-- Email: `ava@example.com`
-- Password: `password123`
-
-Or register a brand new account from `/register`.
-
-## Project Structure
-See `src/components`, `src/pages`, `src/services`, and `src/context` for the organized codebase. `ApplicationForm.jsx` is shared between Add and Edit flows. All API calls live in `src/services/*.js` and go through Axios to JSON Server.
-
-## Build for production
-```bash
-npm run build
-npm run preview
-```
+🔗 Live Application: https://job-hunt-umber.vercel.app/
