@@ -8,7 +8,7 @@
     "server": "json-server --watch db.json --port 5000",
     "build": "vite build",
     "preview": "vite preview",
-    "start": "node server.js"
+    "start": "json-server --watch db.json --host 0.0.0.0 --port $PORT"
   },
   "dependencies": {
     "axios": "^1.7.7",
@@ -16,11 +16,12 @@
     "bootstrap-icons": "^1.11.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.26.0"
+    "react-router-dom": "^6.26.0",
+    "json-server": "^0.17.4"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.1",
-    "json-server": "^0.17.4",
+    
     "vite": "^5.4.1"
   }
 }
